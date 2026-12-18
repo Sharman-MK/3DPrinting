@@ -1,0 +1,179 @@
+#care .tabs a {
+  font-size: 16px;
+  color: var(--accent);
+}
+#care .tabs a:hover,
+#care figcaption a:hover {
+  text-decoration: underline;
+}
+.warning {
+  padding: 22px 26px;
+  border-left: 3px solid #ffb957;
+  background: #211d18;
+  color: #e6dccd;
+}
+.warning b {
+  color: #ffca79;
+}
+.service {
+  margin: 80px 0;
+  scroll-margin-top: 96px;
+}
+.service h3,
+#care > h3 {
+  margin: 14px 0 25px;
+  font-size: clamp(32px, 3.5vw, 60px);
+}
+.service ol {
+  padding-left: 1.3em;
+  color: var(--soft);
+}
+.service li {
+  margin: 0 0 18px;
+  padding-left: 8px;
+}
+.service li::marker {
+  font-weight: bold;
+  color: var(--accent);
+}
+#care figure {
+  margin: 0;
+}
+#care figure + figure {
+  margin-top: 30px;
+}
+#care figcaption {
+  font-size: 14px;
+  color: var(--soft);
+  margin-top: 10px;
+}
+#care figcaption a,
+#clearChecks {
+  color: var(--accent);
+}
+#care #brushPics figure + figure img {
+  max-height: 145px;
+  object-fit: contain;
+  background: white;
+}
+#clogPic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+#clogPic figure:first-child {
+  grid-column: 1/-1;
+}
+#clogPic figure + figure {
+  grid-column: 1/-1;
+  margin-top: 12px;
+}
+#clogPic img {
+  max-height: 350px;
+  object-fit: contain;
+  background: #15191d;
+}
+#pulls {
+  margin-top: 32px;
+  align-items: start;
+  gap: 22px;
+}
+#pulls img {
+  height: clamp(160px, 19vw, 320px);
+  object-fit: contain;
+  background: white;
+}
+#faultCards,
+#checklist {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 46px 26px;
+  align-items: start;
+}
+.repair img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #161a20;
+}
+.repair h4,
+#checklist h4 {
+  font-size: 1.22em;
+  line-height: 1.2;
+}
+.repair summary {
+  font-size: 16px;
+  color: var(--accent);
+  padding: 14px 0;
+}
+.repair details p {
+  font-size: 16px;
+}
+.repair details b {
+  display: block;
+  margin-bottom: 2px;
+}
+#checklist label {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+  align-items: flex-start;
+  cursor: pointer;
+}
+#checklist input {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 3px 0;
+}
+#checklist input:checked + span {
+  text-decoration: line-through;
+  color: var(--soft);
+}
+#clearChecks {
+  font-size: 16px;
+  margin-top: 18px;
+}
+@media (max-width: 960px) {
+  #faultCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #checklist {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (max-width: 730px) {
+  .service {
+    margin: 54px 0;
+  }
+  #faultCards {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .repair img {
+    max-height: 330px;
+  }
+  #care .tabs a {
+    padding: 6px;
+  }
+}
+@media print {
+  #faultCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .repair,
+  figure {
+    break-inside: avoid;
+  }
+  .repair img {
+    max-height: 175px;
+  }
+  #clearChecks {
+    display: none;
+  }
+  .warning,
+  .warning b {
+    color: black;
+    background: white;
+  }
+}

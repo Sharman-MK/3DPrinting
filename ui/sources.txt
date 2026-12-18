@@ -1,0 +1,21 @@
+Interface examples may differ across versions and printer profiles. All screenshots belong to their respective authors.
+
+0.webp — UltiMaker Cura in dark mode with the preview and recommended print settings.
+https://github.com/Ultimaker/Cura
+https://raw.githubusercontent.com/Ultimaker/Cura/main/cura-logo-dark.PNG
+
+1.webp — Bambu Studio with multiple plates, filament slots and selected objects.
+https://flathub.org/apps/com.bambulab.BambuStudio
+https://dl.flathub.org/media/com/bambulab/BambuStudio/cee0255786e89b700ac1f62a58541a48/screenshots/image-1_orig.png
+
+2.webp — Creality Print 6.0 preparing a multicolour job.
+https://wiki.creality.com/en/software/6-0/multi-color-printing
+https://wiki.creality.com/crealityprint/多色打印指南/21.png
+
+3.webp — OrcaSlicer Preview with line colours and time estimates.
+https://www.orcaslicer.com/
+https://www.orcaslicer.com/images/screenshots/preview.png
+
+4.webp — PrusaSlicer with the rotation gizmo active on the virtual print bed.
+https://flathub.org/apps/com.prusa3d.PrusaSlicer
+https://dl.flathub.org/media/com/prusa3d/PrusaSlicer/9d9941fcb43557d7caf675f77a834002/screenshots/image-1_orig.png

@@ -1,0 +1,23 @@
+const repairSources={
+ "mk0": "https://help.prusa3d.com/article/regular-printer-maintenance-mk4-s-mk3-9-s_419000",
+ "mk3": "https://help.prusa3d.com/article/regular-printer-maintenance-mk4-s-mk3-9-s_419000",
+ "brush": "https://west3d.com/products/copper-wire-nozzle-cleaner-brush",
+ "cold7": "https://help.prusa3d.com/article/cold-pull-26702-mk4s-13702-mk4-28702-mk3-9s-21702-mk3-9-23702-mk3-5-28702-mk3-5s-17702-xl_445071",
+ "cold8": "https://help.prusa3d.com/article/cold-pull-26702-mk4s-13702-mk4-28702-mk3-9s-21702-mk3-9-23702-mk3-5-28702-mk3-5s-17702-xl_445071",
+ "level": "https://file2-cdn.creality.com/product/31903413-a549-4167-8e80-ca3ca0be402d#page=7",
+ "s01": "https://www.simplify3d.com/resources/print-quality-troubleshooting/not-sticking-to-the-bed/",
+ "s02": "https://www.simplify3d.com/resources/print-quality-troubleshooting/under-extrusion/",
+ "s04": "https://www.simplify3d.com/resources/print-quality-troubleshooting/gaps-in-top-layers/",
+ "s05": "https://www.simplify3d.com/resources/print-quality-troubleshooting/stringing-or-oozing/",
+ "s06": "https://www.simplify3d.com/resources/print-quality-troubleshooting/overheating/",
+ "s07": "https://www.simplify3d.com/resources/print-quality-troubleshooting/layer-shifting/",
+ "s08": "https://www.simplify3d.com/resources/print-quality-troubleshooting/layer-separation-and-splitting/",
+ "s09": "https://www.simplify3d.com/resources/print-quality-troubleshooting/grinding-filament/",
+ "s10": "https://www.simplify3d.com/resources/print-quality-troubleshooting/clogged-extruder/",
+ "s11": "https://www.simplify3d.com/resources/print-quality-troubleshooting/stops-extruding-mid-print/",
+ "s13": "https://www.simplify3d.com/resources/print-quality-troubleshooting/blobs-and-zits/",
+ "s19": "https://www.simplify3d.com/resources/print-quality-troubleshooting/vibrations-and-ringing/",
+ "s23": "https://www.simplify3d.com/resources/print-quality-troubleshooting/warping/",
+ "s24": "https://www.simplify3d.com/resources/print-quality-troubleshooting/poor-surface-above-supports/",
+ "s26": "https://www.simplify3d.com/resources/print-quality-troubleshooting/poor-bridging/"
+};

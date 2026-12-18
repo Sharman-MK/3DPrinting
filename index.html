@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en-MY">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#060709" />
+    <meta
+      name="description"
+      content="A Malaysian beginner’s guide to 3D printing. Compare Bambu Lab and Creality printers, set up a slicer and estimate costs in RM."
+    />
+    <title>Introduction to 3D Printing | MK</title>
+    <link rel="icon" href="images/logo.svg" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script defer src="scripts/deck.js"></script>
+    <script defer src="scripts/app.js"></script>
+    <link rel="stylesheet" href="styles/guide.css" />
+    <script defer src="bambu/data.js"></script>
+    <script defer src="creality/data.js"></script>
+    <script defer src="cura/settings.js"></script>
+    <script defer src="scripts/guide.js"></script>
+    <link rel="stylesheet" href="care/workshop.css" />
+    <script defer src="care/sources.js"></script>
+    <script defer src="care/workshop.js"></script>
+    <script defer src="scripts/compare.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#learn">Skip to guide</a>
+    <header>
+      <a href="#top" aria-label="MK home"><img src="images/logo.svg" alt="MK" /></a>
+      <nav id="links" aria-label="Guide sections">
+        <a href="#learn">Overview</a><a href="#printers">Printers</a><a href="#materials">Filaments</a
+        ><a href="#colour">Multicolour</a><a href="#slicers">Slicers</a><a href="#settings">Settings</a
+        ><a href="#cost">Costs</a><a href="#care">Maintenance</a>
+      </nav>
+      <a class="button" href="#compare">Compare printers</a
+      ><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button>
+    </header>
+    <main id="top">
+      <div class="hero">
+        <div>
+          <small>MK &nbsp; / &nbsp; Beginner’s guide</small>
+          <h1>Introduction to<br /><span>3D Printing</span></h1>
+          <p>
+            Choose a printer, prepare your first model and troubleshoot your prints with this hands-on guide.
+          </p>
+          <a class="button" href="#learn">Explore the guide &nbsp; ↓</a>
+          <a class="ghost" href="#printers">Browse printers ↓</a>
+        </div>
+        <a href="#learn" class="scroll" aria-label="Scroll down">⌄</a>
+      </div>
+      <section id="learn" tabindex="-1">
+        <small>01 &nbsp; / &nbsp; The basics</small>
+        <h2>One layer at a time.</h2>
+        <p class="lead">
+          A 3D printer turns a digital model into a physical object. A filament printer melts plastic and
+          traces each cross-section, building upwards until the shape is complete.
+        </p>
+        <div class="steps">
+          <div>
+            <i>01</i>
+            <h3>Model</h3>
+            <p>
+              Design a cable clip or download a licensed model. Measure the cable and check the file’s
+              dimensions in millimetres.
+            </p>
+          </div>
+          <div>
+            <i>02</i>
+            <h3>Slice</h3>
+            <p>
+              Software divides the model into layers and plans nozzle movements. Preview the paths before
+              sending the job.
+            </p>
+          </div>
+          <div>
+            <i>03</i>
+            <h3>Print</h3>
+            <p>
+              Watch the first layer stick, let the plate cool and test the fit. Adjust the opening and try
+              again.
+            </p>
+          </div>
+        </div>
+        <div id="basics"></div>
+      </section>
+      <div class="light">
+        <section id="printers">
+          <small>02 &nbsp; / &nbsp; Malaysia buying guide</small>
+          <h2>Find your printer.</h2>
+          <p>Browse by brand. Open a photo for a closer look or follow its source for specifications.</p>
+          <div id="brands" class="tabs"></div>
+          <div class="controls">
+            <input
+              type="search"
+              id="printerSearch"
+              aria-label="Search printers"
+              placeholder="Search this brand"
+            /><select id="series" aria-label="Printer family"></select
+            ><output id="found" aria-live="polite"></output>
+          </div>
+          <div id="gallery"></div>
+          <button id="more" class="button">Show more</button>
+          <p class="note">
+            Model photos include earlier generations and regional bundles. A missing price means the exact
+            Malaysian package needs a quote. Check the configuration on the seller’s page before ordering.
+          </p>
+          <h3 id="compare">Compare printers</h3>
+          <p>
+            Choose any three catalogue entries. Each menu follows the same brand and model order as Find your
+            printer.
+          </p>
+          <div id="presets" class="tabs"></div>
+          <div class="compare" id="cards"></div>
+          <p class="note">
+            Indicative Malaysian prices in MYR, December 2026. Select a price for its retailer listing.
+            Promotions, stock and packages vary. Creality Hi prices are historical. Photos from Micro Center,
+            Smith3D and Creality.
+          </p>
+          <div id="buy"></div>
+        </section>
+      </div>
+      <section id="materials">
+        <small>03 &nbsp; / &nbsp; Material guide</small>
+        <h2>What should you print with?</h2>
+        <p class="lead">
+          Choose a spool to see how it behaves. Compare the trade-offs below before buying a roll.
+        </p>
+        <div id="spools"></div>
+        <div id="materialInfo"></div>
+        <div class="table"><table id="materialTable"></table></div>
+        <p class="note">
+          Typical starting ranges for these material families. The label and technical data sheet for your
+          exact grade take priority. Confirm hotend, bed, enclosure and ventilation limits before heating.
+        </p>
+      </section>
+      <section id="colour" class="split">
+        <div>
+          <small>04 &nbsp; / &nbsp; Multicolour printing</small>
+          <h2>Four colours.<br />One nozzle.</h2>
+          <p>
+            A feeder unloads one filament, loads the next and purges the previous colour. A four-slot unit can
+            switch among four compatible spools during a print.
+          </p>
+          <div id="systems" class="tabs"></div>
+          <div id="systemInfo"></div>
+        </div>
+        <div id="systemPic"></div>
+      </section>
+      <section class="band">
+        <h3>Try a two-colour nameplate.</h3>
+        <p>
+          Make a 2 mm base and raise the letters by 0.6 mm. In Preview, find the first lettering layer. Add
+          one colour change there, or insert a supported pause and change filament manually. Keep the letters
+          above the base to avoid repeated swaps on every layer.
+        </p>
+        <p>
+          For mixed colours on the same layer, paint the parts, assign each spool and inspect the purge
+          estimate. Dark-to-light changes often need more flushing. Keep the prime tower if the profile calls
+          for it. Print several identical pieces together to share changes. Check feeder compatibility before
+          loading flexible TPU.
+        </p>
+      </section>
+      <section id="slicers">
+        <small>05 &nbsp; / &nbsp; Software</small>
+        <h2>Meet your slicer.</h2>
+        <p class="lead">
+          Start with the exact printer, nozzle and filament profile. An STL carries geometry. A 3MF project
+          can also carry colours and settings, so check imported profiles before printing.
+        </p>
+        <div class="tabs" id="apps"></div>
+        <div class="split panel">
+          <div id="appinfo"></div>
+          <div id="screenshot"></div>
+        </div>
+        <div class="split prep">
+          <div>
+            <h3>Check the layer preview.</h3>
+            <p>
+              Drag the slider to reveal the path one layer at a time. The highlighted line is the current
+              perimeter of this illustrated vase.
+            </p>
+            <p>
+              In your slicer, start at layer one and look for gaps. Move upwards to find unsupported islands,
+              missing thin walls and unnecessary supports. Check the last layer for a closed roof or an
+              intentional opening.
+            </p>
+          </div>
+          <div class="preview">
+            <canvas
+              width="720"
+              height="500"
+              id="layers"
+              aria-label="Illustration of a twisted vase sliced into horizontal paths"
+            ></canvas
+            ><label
+              >Layer preview <output id="layerNo"></output
+              ><input type="range" id="layer" min="1" max="250" value="190"
+            /></label>
+          </div>
+        </div>
+      </section>
+      <section id="settings">
+        <small>06 &nbsp; / &nbsp; Print settings</small>
+        <h2>Fine-tune your print.</h2>
+        <p>Starting points for PLA with a 0.4 mm nozzle. Stay within the printer and spool limits.</p>
+        <div class="tabs" id="profiles"></div>
+        <div id="values" class="steps"></div>
+        <p id="tip"></p>
+        <div id="tuning"></div>
+        <div id="cura">
+          <small>UltiMaker Cura · Custom mode</small>
+          <h2>Inside the settings panel.</h2>
+          <p>
+            Choose your actual printer, 0.4 mm nozzle and PLA profile. Open Print settings, switch to Custom
+            and use the visibility menu to show more fields. This worked example is for an indoor desk
+            organiser. Each line explains when to change the value.
+          </p>
+          <div id="recipe"></div>
+          <h3>Search Cura settings</h3>
+          <p>
+            Look up a setting by label, keyword or internal name. The base definition includes expert, machine
+            and internal controls. Your printer profile and Cura version determine which ones appear. Leave
+            machine limits and start codes at their verified defaults.
+          </p>
+          <div class="controls">
+            <input
+              id="findCura"
+              type="search"
+              aria-label="Search Cura settings"
+              placeholder="Try retraction, seam or bridge"
+            /><select id="curaGroup" aria-label="Cura category"></select
+            ><output id="matches" aria-live="polite"></output>
+          </div>
+          <div id="definitions"></div>
+          <button class="button" id="continue">More settings</button>
+          <p class="note">
+            Definitions adapted from
+            <a href="https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json"
+              >UltiMaker Cura</a
+            >
+            · <a href="cura/LICENSE.txt">LGPL v3</a> · <a href="cura/fdmprinter.def.json">Source data</a>
+          </p>
+        </div>
+      </section>
+      <div class="tint">
+        <section class="split" id="infill">
+          <div>
+            <small>07 &nbsp; / &nbsp; Inside the print</small>
+            <h2>Choose an infill.</h2>
+            <p>
+              Infill supports the top surface and braces the walls. For many functional prints, stronger walls
+              and better layer orientation help more than a solid centre.
+            </p>
+            <div id="patterns" class="tabs"></div>
+            <p id="why"></p>
+          </div>
+          <div class="preview">
+            <canvas id="pattern" width="640" height="410" aria-label="Infill pattern illustration"></canvas
+            ><label
+              >Illustrative density <output id="pct"></output
+              ><input type="range" min="5" max="50" value="15" step="5" id="density"
+            /></label>
+          </div>
+        </section>
+      </div>
+      <section id="supports">
+        <small>08 &nbsp; / &nbsp; Overhangs</small>
+        <h2>Tree or normal supports?</h2>
+        <p class="lead">
+          Rotate the model first. A short bridge can span two anchored ends, but an island that starts in
+          mid-air needs support.
+        </p>
+        <div class="split diagrams">
+          <div>
+            <svg viewBox="0 0 400 240" role="img" aria-label="Branching supports touch the hands of a figure">
+              <path
+                class="support"
+                d="M60 215Q120 187 99 126L78 94M102 147L135 109M340 215Q280 187 301 126L322 94M298 147L265 109"
+              />
+              <circle cx="200" cy="56" r="30" />
+              <path
+                d="M162 91L80 65Q56 68 69 89L165 127L153 212H188L200 156L212 212H247L235 127L331 89Q344 68 320 65L238 91Z"
+              />
+              <path class="plate" d="M30 220H370" />
+            </svg>
+            <h3>Tree supports</h3>
+            <p>
+              Branches reach scattered details on miniatures, hands and curved shapes. Small contact points
+              can leave fewer marks. Check that tall branches are stable and can be removed without snapping
+              the model.
+            </p>
+          </div>
+          <div>
+            <svg viewBox="0 0 400 240" role="img" aria-label="Normal supports beneath a horizontal shelf">
+              <defs>
+                <pattern id="lines" width="12" height="10" patternUnits="userSpaceOnUse">
+                  <path d="M3 0V10" stroke="#51dceb" stroke-width="4" />
+                </pattern>
+              </defs>
+              <path d="M65 214V52H335V84H104V214Z" />
+              <path fill="url(#lines)" d="M110 98H332V215H110Z" />
+              <path class="plate" d="M30 220H370" />
+              <path stroke="#51dceb" stroke-width="6" d="M110 93H332" />
+            </svg>
+            <h3>Normal supports</h3>
+            <p>
+              Use a regular grid of lines under wide shelves, flat ceilings and boxy brackets. A dense
+              interface helps smooth the underside. Expect more contact area and plan how to pull the support
+              out.
+            </p>
+          </div>
+        </div>
+        <div id="supportTips"></div>
+      </section>
+      <div class="tint">
+        <section id="cost" class="split">
+          <div>
+            <small>09 &nbsp; / &nbsp; Cost calculator</small>
+            <h2>What will it cost?</h2>
+            <p>
+              Use the weight and time for one unit, including purge and support material. Enter 1.5 for 90
+              minutes. Post-processing and design apply once per order.
+            </p>
+            <form id="calc"></form>
+            <button id="reset" class="ghost">Reset to sheet example ↺</button>
+          </div>
+          <div class="result" aria-live="polite">
+            <small>Order total after discount</small>
+            <h2 id="total"></h2>
+            <div id="bill"></div>
+          </div>
+        </section>
+      </div>
+      <section id="care">
+        <small>10 &nbsp; / &nbsp; Workshop guide</small>
+        <h2>Printer maintenance.</h2>
+        <p class="lead">
+          Start with what you can see. Plastic on the outside of a nozzle, a blockage inside it and fine
+          strings between parts call for different fixes.
+        </p>
+        <div class="tabs">
+          <a href="#nozzle">Clean a nozzle ↓</a><a href="#clogs">Clear a clog ↓</a
+          ><a href="#faults">Identify a defect ↓</a><a href="#routine">Routine checks ↓</a>
+        </div>
+        <p class="warning">
+          <b>Before touching the printer</b><br />These steps cover filament printers. Stop motion, let the
+          machine cool and disconnect power before mechanical work. Use heat only in a procedure approved for
+          your model. Stop if wiring is damaged, temperature readings jump or plastic surrounds the heater
+          wires. Never pull a blob off the wiring.
+        </p>
+        <div class="split service" id="nozzle">
+          <div>
+            <small>01 / Surface cleaning</small>
+            <h3>Plastic stuck to the nozzle?</h3>
+            <p>
+              Dark flecks in a light print can come from old plastic on the outside of the hotend. A brush
+              removes surface residue. It cannot reach a blockage in the melt path.
+            </p>
+            <ol>
+              <li>
+                Confirm the nozzle material and coating. Check the maker’s permitted tool. A wire brush can
+                ruin a coated nozzle.
+              </li>
+              <li>
+                Move the head to its service position using the controls. If the manual requires heat, follow
+                its exact cycle and shutdown instructions. Never bring a metal brush near live wiring.
+              </li>
+              <li>
+                With power isolated, use eye protection and light strokes on the exposed metal only. Stay
+                clear of heater and sensor leads. Keep your hands off hot surfaces.
+              </li>
+              <li>
+                Once cool, check for loose bristles. If residue returns from above the nozzle, stop and check
+                for a hotend leak.
+              </li>
+            </ol>
+          </div>
+          <div id="brushPics"></div>
+        </div>
+        <div id="clogs" class="service">
+          <small>02 / Filament path</small>
+          <h3>Find the blockage.</h3>
+          <p class="lead">
+            Clicking is a clue. It can come from a tangled spool, a jammed feeder, a nozzle pressed into the
+            bed or a genuine clog.
+          </p>
+          <div class="split">
+            <div id="clogPic"></div>
+            <div>
+              <h4>1. Trace the feed path</h4>
+              <p>
+                Stop the job. Check for crossed filament, an empty spool, a tight tube bend or a feeder error.
+                Use the printer’s unload routine. Never yank cold filament.
+              </p>
+              <h4>2. Separate a bed problem from a flow problem</h4>
+              <p>
+                Use the printer’s normal load or purge command with the nozzle clear of the plate and the
+                correct material preset. Keep hands away. If it feeds freely here but stalls on layer one,
+                recalibrate the nozzle gap.
+              </p>
+              <h4>3. Choose the right clearing method</h4>
+              <p>
+                If some plastic flows, use the maker’s guided cold pull only on supported hotends. Follow the
+                specified material, temperatures and release sequence. With no flow, stop forcing the feeder
+                and use the model’s full blockage procedure or arrange service. Never drill the orifice.
+              </p>
+              <h4>4. Prove the fix</h4>
+              <p>
+                Purge again and print a small single-wall box. Look for continuous walls without clicking or
+                missing bands. A repeat failure after several minutes points to cooling or heat creep.
+              </p>
+            </div>
+          </div>
+          <div id="pulls" class="split"></div>
+          <p class="note">
+            Prusa cold-pull examples. Compare the debris and the shape of the tip. Colour alone does not
+            diagnose a clog.
+          </p>
+        </div>
+        <div class="service" id="faults">
+          <small>03 / Visual diagnosis</small>
+          <h3>What went wrong?</h3>
+          <p>
+            Choose the closest symptom. Select any photo to enlarge it, then open the repair steps. Change one
+            variable and repeat the same test print.
+          </p>
+          <div class="tabs" id="repairFilters"></div>
+          <div id="faultCards"></div>
+        </div>
+        <div class="service" id="routine">
+          <small>04 / Preventive care</small>
+          <h3>Workshop checklist</h3>
+          <p>Follow your model’s service intervals. Use this checklist for the current session.</p>
+          <div id="checklist"></div>
+          <button id="clearChecks">Reset checklist ↺</button>
+        </div>
+        <h3>More workshop guides</h3>
+        <div id="manual"></div>
+      </section>
+    </main>
+    <dialog id="viewer">
+      <button id="dismiss" aria-label="Close image">×</button><img id="large" alt="" />
+      <p id="caption"></p>
+    </dialog>
+    <footer>
+      <img src="images/logo.svg" alt="MK" /><button id="print">Print / Save PDF</button
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

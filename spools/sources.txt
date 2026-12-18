@@ -1,0 +1,37 @@
+Polymaker product imagery. Rights belong to the respective owners.
+
+pla.webp — Panchroma™ Basic PLA
+https://us.polymaker.com/products/panchroma-pla
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/CA19010_Isometric_Top.png?v=1759767375
+
+petg.webp — Polymaker™ PETG
+https://us.polymaker.com/products/petg
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PB05014_Isometric_Top_2ccd0ffa-d669-4cb1-84ef-5e5c9c3075ac.png?v=1761151520
+
+tpu.webp — PolyFlex™ TPU95
+https://us.polymaker.com/products/polyflex-tpu95
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/blue_dad8ae89-4122-4319-953b-58025fd6ec3a.png?v=1732036044
+
+abs.webp — PolyLite™ ABS
+https://us.polymaker.com/products/polylite-abs
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PE01028_PDT_Isometric_Top.png?v=1732055482
+
+asa.webp — Polymaker™ ASA
+https://us.polymaker.com/products/asa
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/pop_blue.png?v=1731517531
+
+nylon.webp — PolyMide™ CoPA
+https://us.polymaker.com/products/polymide-copa
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/copa_spool_square.png?v=1731102029
+
+pc.webp — PolyLite™ PC
+https://us.polymaker.com/products/polylite-pc
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/polylite_pc_spool.png?v=1732036844
+
+pva.webp — PolyDissolve™ S1 (PVA)
+https://us.polymaker.com/products/polydissolve-s1
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/ph01001_pdt_isometric_top.png?v=1732040339
+
+pla-cf.webp — PolyLite™ PLA-CF
+https://us.polymaker.com/products/polylite-pla-cf
+https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PLA-CF_Square.png?v=1732055340
